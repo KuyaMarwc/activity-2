@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Favorite Players Gallery</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                  url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZxiDrJLWd7Q-bZyaJzt8ywu1Wcn4p7KlPCQ&s');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      min-height: 100vh;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+    
+    .container {
+      max-width: 1200px;
+      width: 100%;
+    }
+    
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    
+    .title-box {
+      background-color: rgba(0, 0, 0, 0.7);
+      border: 3px solid rgb(218, 67, 7);
+      border-radius: 10px;
+      padding: 20px 50px;
+      margin: 0 auto 30px;
+      text-align: center;
+      color: rgb(255, 255, 255);
+      font-size: 40px;
+      font-weight: bold;
+      box-shadow: 0 0 15px rgba(218, 67, 7, 0.5);
+      max-width: 500px;
+    }
+    
+    .gallery {
+      background-color: rgba(0, 0, 0, 0.8);
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+    
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 0 auto;
+    }
+    
+    td {
+      width: 160px;
+      height: 250px;
+      border: 2px solid #444;
+      text-align: center;
+      vertical-align: top;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+    
+    td:hover {
+      transform: scale(1.05);
+      border-color: #1a75ff;
+      box-shadow: 0 0 15px rgba(27, 117, 255, 0.5);
+      z-index: 10;
+    }
+    
+    td img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    
+    td:hover img {
+      transform: scale(1.1);
+    }
+    
+    .player-name {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+      color: white;
+      padding: 10px 5px 5px;
+      font-weight: bold;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    
+    td:hover .player-name {
+      opacity: 1;
+    }
+    
+    .tall-cell {
+      height: 510px;
+    }
+    
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      color: #aaa;
+      font-size: 14px;
+    }
+    
+    @media (max-width: 768px) {
+      .title-box {
+        font-size: 28px;
+        padding: 15px 30px;
+      }
+      
+      td {
+        width: 120px;
+        height: 180px;
+      }
+      
+      .tall-cell {
+        height: 370px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title-box">MY FAVORITE PLAYERS OAT 🏀</div>
+    </header>
+    
+    <section class="gallery">
+      <table>
+        <!-- Row 1 -->
+        <tr>
+          <td>
+            <a href="https://en.wikipedia.org/wiki/Michael_Jordan" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Michael_Jordan_in_2014.jpg" alt="Michael Jordan">
+              <div class="player-name">Michael Jordan</div>
+            </a>
+          </td>
+          <td>
+            <a href="https://en.wikipedia.org/wiki/LeBron_James" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/LeBron_James%2C_25_November_2023_02_%28cropped_2%29.jpg" alt="LeBron James">
+              <div class="player-name">LeBron James</div>
+            </a>
+          </td>
+          <td>
+            <a href="https://en.wikipedia.org/wiki/Kobe_Bryant" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Kobe_Bryant_7144_adjusted.jpg" alt="Kobe Bryant">
+              <div class="player-name">Kobe Bryant</div>
+            </a>
+          </td>
+          <td>
+            <a href="https://en.wikipedia.org/wiki/Stephen_Curry" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/P20230117CS-0446_%2852636052820%29_%28cropped%29.jpg" alt="Stephen Curry">
+              <div class="player-name">Stephen Curry</div>
+            </a>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <a href="https://en.wikipedia.org/wiki/Magic_Johnson" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Magic_Johnson_at_SXSW_2022_%2851958828669%29_%28cropped%29.jpg" alt="Magic Johnson">
+              <div class="player-name">Magic Johnson</div>
+            </a>
+          </td>
+          <td>
+            <a href="https://en.wikipedia.org/wiki/Luka_Dončić" target="_blank">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN6Exk0KyQURwtcze7ASVe5gb_sKqPwEC-Dw&s" alt="Luka Dončić">
+              <div class="player-name">Luka Dončić</div>
+            </a>
+          </td>
+          <td>
+            <a href="https://en.wikipedia.org/wiki/Wilt_Chamberlain" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Wilt_Chamberlain_100_Point_Game_1962_%28original%29.jpg" alt="Wilt Chamberlain">
+              <div class="player-name">Wilt Chamberlain</div>
+            </a>
+          </td>
+          <td>
+            <a href="https://en.wikipedia.org/wiki/Shaquille_O%27Neal" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Shaquille_O%27Neal_Free_Throw.jpg" alt="Shaquille O'Neal">
+              <div class="player-name">Shaquille O'Neal</div>
+            </a>
+          </td>
+        </tr>
+
+        
+        <tr>
+          <td>
+            <a href="https://en.wikipedia.org/wiki/Kareem_Abdul-Jabbar" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Kareem_Abdul-Jabbar_May_2014.jpg" alt="Kareem Abdul-Jabbar">
+              <div class="player-name">Kareem Abdul-Jabbar</div>
+            </a>
+          </td>
+          <td>
+            <a href="https://en.wikipedia.org/wiki/Bill_Russell" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Bill_Russell_%28cropped%29.jpg" alt="Bill Russell">
+              <div class="player-name">Bill Russell</div>
+            </a>
+          </td>
+          <td>
+            <a href="https://en.wikipedia.org/wiki/Kevin_Durant" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Kevin_Durant_%28Wizards_v._Warriors%2C_1-24-2019%29_%28cropped%29.jpg" alt="Kevin Durant">
+              <div class="player-name">Kevin Durant</div>
+            </a>
+          </td>
+          <td>
+            <a href="https://en.wikipedia.org/wiki/James_Harden" target="_blank">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Harden_dribbling_midcourt%2C_Cavaliers_vs_Nets_on_January_17%2C_2022_%28cropped%29.jpg" alt="James Harden">
+              <div class="player-name">James Harden</div>
+            </a>
+          </td>
+        </tr>
+      </table>
+    </section>
+    
+    <footer>
+      <p> My Favorite Players Gallery &copy; 2025 | Hover over images to see effects</p>
+    </footer>
+  </div>
+</body>
+</html>
